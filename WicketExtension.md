@@ -70,14 +70,18 @@ Run a normal JEE analysis.
 
 <a name="analysis"></a>
 ## Analysis processing
-
-TODO AGR : See PSFT security extension (Application level log)     
+  
 
 <a name="checks"></a>
 ## Checks to be performed upon analysis
 
-You can check how many custom objects have been created.   
-You can check also how many links have been created.   
+You can check how many custom objects have been created, either from the JEE log, or from Analysis Unit content.  
+        log.info("Wicket HTML Objects: %d" % self.objectCount)   
+ 
+You can check also how many links have been created, from the 3 log messages in ApplicationExtensions log:   
+	logging.info("Links created: %s" % str(self.NbActionLinks))   
+	logging.info("Links to created: %s" % str(self.NbLinksToWicketObjects))   
+	logging.info("Links from created: %s" % str(self.NbLinksFromWicketObjects))   
 
 
 <a name="expect"></a>
