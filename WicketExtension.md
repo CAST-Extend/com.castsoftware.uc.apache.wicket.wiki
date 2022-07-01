@@ -91,15 +91,15 @@ Custom objects will be created in Analysis Service as follow:
 ## List of custom objects
 | ID          | icon     | Custom object type    | 
 | ------------|:--------:|:----------------------|
-| 2067002     |     | IDEAL Program         |
-| 2067010     |   | IDEAL Procedure       |
+| 2123001     |          | Wicket HTML Object|
 
 <a name="links"></a>
-## List of links between custom objects
-| link type       | Caller type     | Callee type     | Detection pattern (as of v1.2.0)                                | 
-| ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| callLink        | XXX             |  IDEAL Program  |                                                                 |
-| callLink        | YYY             |  Cobol/Assembl  |                                                                 |
+## List of links created by the extension   
+| link type       | Caller type      | Callee type     | Detection pattern (as of v1.2.0)                                | 
+| ----------------|:-----------------|:----------------|:----------------------------------------------------------------|
+| callLink        | CAST_Web_File    | Java method     | action=\"\#\{"                                                  |
+| referLink       | Java method (or other) |  Wicket HTML Object| wicketRef                                              |
+| callLink        | Wicket HTML Object|  Java method (or other)  | Link[<>\w]*\("                                         |
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
