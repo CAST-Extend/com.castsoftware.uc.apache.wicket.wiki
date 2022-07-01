@@ -92,7 +92,7 @@ Custom objects will be created in Analysis Service as follow:
 ## List of custom objects
 | ID          | icon     | Custom object type    | 
 | ------------|:--------:|:----------------------|
-| 2123001     |          | Wicket HTML Object|
+| 2123001     |  <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.apache.wicket/master/WicketHtmlObject.ico" alt="WicketHtmlObject" width="32" height="32"> | Wicket HTML Object|
 
 <a name="links"></a>
 ## List of links created by the extension   
