@@ -111,8 +111,20 @@ TODO: insert a complete end-to-end view here
 <a name="imaging"></a>
 ## Sample views in CAST Imaging
 
-Creating Wicket Objects when wicket:id is detected in the HTML   
+Creating Wicket Objects when wicket:id is detected in the HTML    
 ![object_wicketid](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.apache.wicket/master/object_wicketid.png)
+
+Creating logical links between HTML files and Java Classes    
+![object_wicketid](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.apache.wicket/master/link_html_javaclass.png)
+
+Creating links from wicket classes to their constructors and onInitialize, onBeforeRender, onConfigure methods (for transactions)     
+![object_wicketid](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.apache.wicket/master/link_javaclass_onXXX.png)
+
+Creating refer links from java to wicket objects       
+![object_wicketid](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.apache.wicket/master/link_java_wicket.png)
+
+Creating call links from wicket objects to java when Links classes are assigned to wicket html objects          
+![object_wicketid](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.apache.wicket/master/link_wicket_java.png)
 
 
 
