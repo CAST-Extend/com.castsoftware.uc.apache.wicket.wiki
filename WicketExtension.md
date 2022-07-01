@@ -18,10 +18,7 @@ The extension is published under GNU LGPL v3 open source license
 - [What results can you expect?](#expect)
    - [List of custom objects](#objects)
    - [List of links between custom objects](#links)
-   - [CA Ideal and CA Datacom metamodels diagram](#diagram)
    - [Sample graphical view in Enlighten](#graphical)
-   - [List of quality rules](#rules)
-   - [List of quality rules - per technical criteria](#rulespertc)
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#limitations)
 - [Release Notes](#rn)
@@ -117,10 +114,11 @@ Custom objects will be created in Analysis Service as follow:
 <a name="rn"></a>
 # Release Notes
 ## Version 1.0.0
-First internal version in 2017   
+First version published in 2017   
+Limited to 1 link created       
 
 ## Version 1.1.0
-First internal version in 2009  
+Bug fix    
 
 ## Version 1.2.0
 Creation of objects...
