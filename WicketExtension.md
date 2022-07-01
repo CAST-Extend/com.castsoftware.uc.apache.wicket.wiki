@@ -19,6 +19,7 @@ The extension is published under GNU LGPL v3 open source license
    - [List of custom objects](#objects)
    - [List of links between custom objects](#links)
    - [Sample graphical view in Enlighten](#graphical)
+   - [Sample views in CAST Imaging](#imaging)
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#limitations)
 - [Release Notes](#rn)
@@ -105,6 +106,16 @@ Custom objects will be created in Analysis Service as follow:
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
 
+TODO: insert a complete end-to-end view here   
+
+<a name="imaging"></a>
+## Sample views in CAST Imaging
+
+Creating Wicket Objects when wicket:id is detected in the HTML   
+![object_wicketid](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.apache.wicket/master/object_wicketid.png)
+
+
+
 <a name="knownIssues"></a>
 # Known issues
 
@@ -119,11 +130,11 @@ Custom objects will be created in Analysis Service as follow:
 # Release Notes
 ## Version 1.0.0
 First version published in 2017   
-Limited to 1 link created       
+Limited to a single type of link created       
 
 ## Version 1.1.0
 Bug fix    
 
 ## Version 1.2.0
-Creation of objects...
-Creation of additional links...
+Creation of WicketHtmlObject objects      
+Creation of additional links   
